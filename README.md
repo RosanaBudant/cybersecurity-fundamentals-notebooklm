@@ -19,6 +19,7 @@ As seguintes fontes foram selecionadas por sua credibilidade e relevância no me
 - https://www.cloudflare.com/learning/security/what-is-cyber-security/  
 - https://www.cloudflare.com/learning/security/what-is-web-application-security/  
 
+Estas fontes foram utilizadas como base para análise no NotebookLM.
 ---
 
 ## 🧠 Engenharia de Prompts
@@ -245,3 +246,13 @@ Este glossário reúne os principais termos e conceitos de cibersegurança abord
 - "Explique [conceito] como se eu fosse iniciante, mas incluindo aplicações no mercado de trabalho"
 
 - "Me dê um exemplo realista de exploração de [vulnerabilidade] e como ela poderia ser mitigada"
+
+---
+
+## 🚀 Conclusão
+
+Este projeto demonstrou o uso da Inteligência Artificial como ferramenta de apoio ao aprendizado.
+
+Além da compreensão dos conceitos de cibersegurança, foi possível desenvolver habilidades de engenharia de prompts, pensamento crítico e organização do conhecimento.
+
+O uso do NotebookLM, aliado a fontes confiáveis, permitiu a construção de um material estruturado.
